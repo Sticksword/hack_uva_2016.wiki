@@ -4,6 +4,7 @@ Gets all events.
 ### Returns:
 * On HTTP 200: JSON data of all events is returned.
 
+
 ## `POST /api/events`
 Creates an event.
 
