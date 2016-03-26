@@ -1,10 +1,10 @@
-## `GET /events`
+## `GET /api/events`
 Gets all events.
 
 ### Returns:
 * On HTTP 200: JSON data of all events is returned.
 
-## `POST /events`
+## `POST /api/events`
 Creates an event.
 
 ### POST parameters:
